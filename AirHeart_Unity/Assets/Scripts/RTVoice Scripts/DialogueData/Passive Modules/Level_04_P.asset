@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23c51ba374afdd445a3582d05f8e1e6b, type: 3}
+  m_Name: Level_04_P
+  m_EditorClassIdentifier: 
+  dialogue:
+  - 
+  - 'Welcome to the Roman Colosseum! This is your fourth stop along our journey to
+    discover the seven wonders of the modern world. '
+  - Built around 72 AD, the architects of the Roman Colosseum had to conquer a variety
+    of slip-ups and problems encountered along the way.
+  - Additionally, they had to ensure that this glorious building would stand the
+    test of time.
+  - 'Just as they overcame their challenges, you will learn about how to implement
+    problem-solving into your own life. '
+  - 'What is problem-solving? Most people have some sort of idea or definition for
+    the concept, '
+  - 'and often implement it to overcome unforeseen challenges in their day-to-day
+    life. '
+  - 'However, problem-solving can become more difficult during a depressive episode. '
+  - 'Specifically within this context, problem-solving includes techniques where
+    an individual '
+  - 'attempts to identify effective means of coping with their problems of everyday
+    living. '
+  - 'This involves a set of steps for analyzing a problem, identifying options for
+    coping, evaluating the options, '
+  - 'deciding upon a plan, and developing strategies for implementing the plan. '
+  - "Let\u2019s talk about the SOLVE technique. This helps guide you through steps
+    to identify and solve problems encountered in your life. "
+  - 'Each letter of the word SOLVE stands for a separate step in this technique. '
+  - First, starting with S or Selecting the problem. Think about situations when
+    you feel distress.
+  - 'For example, do you experience any family stress, mobility issues, managing
+    your mood, or emotional or social problems? '
+  - "Let\u2019s take Georgia for example. Georgia is a 21-year-old senior in college "
+  - 'who was diagnosed with major depressive disorder (MDD) during the COVID-19 pandemic. '
+  - 'Georgia had to do her freshman and sophomore years alone, isolated in her dorm
+    room. '
+  - 'When the pandemic ended, Georgia felt herself getting better, however, she feels
+    herself slipping into a depressive episode. '
+  - 'She wants to find a way to reduce her negative symptoms and break out of her
+    depressive spiral.  '
+  - 'Next is O or opening your mind to all solutions. This is where you brainstorm
+    all possible solutions. '
+  - "Even ideas that seem ridiculous may generate realistic solutions. Let\u2019s
+    return to Georgia. "
+  - 'The solutions I thought of were that Georgia could talk to her psychiatrist
+    or plan one outing with her friends per week. '
+  - "L stands for listing the potential pros and cons of each potential solution.
+    Let\u2019s look at the solutions Georgia came up with. "
+  - First, Georgia said that she could talk to her doctor. What are some pros for
+    this suggestion?
+  - 'The pros for talking to a psychiatrist is receiving professional advice from
+    a medical professional who has experience in depressive episodes. '
+  - Additionally, she could prescribe either therapy sessions, medication, or a mix
+    of both. Now, what are some cons?
+  - 'Going to see a psychiatrist could be expensive, especially if Georgia does not
+    have the monetary funds. '
+  - "Similarly, therapy could be too time-intensive for Georgia\u2019s busy schedule,
+    and Georgia could worry about the side effects of the medication."
+  - "Now let\u2019s look at the other solution we mentioned, planning a weekly outing
+    with her friends. What are some pros for this solution?"
+  - Pros for this idea could include seeing her friends weekly and keeping in touch.
+    It also gives Georgia a reason to leave her apartmen
+  - or break up her classes with something fun and non-academic
+  - 'Being around her friends could also put Georgia into a positive mood for the
+    remainder of the day. Now, what about cons for this idea? '
+  - "Potential cons could include Georgia or her friends\u2019 busy schedules. Georgia\u2019s
+    free time may not match with her friends\u2019 free time. "
+  - Now that we have made our list of pros and cons for each idea, the next step
+    is V or verifying the best solution.
+  - 'Examine the pros and cons of the solutions listed. You may want to rank order
+    the solutions based on which solutions are most practical and/or desirable. '
+  - 'For Georgia, which plan should she choose? How about starting with making weekly
+    plans with her friends, '
+  - then, if her mood does not improve in the next three weeks, she makes an appointment
+    with her psychiatrist.
+  - 'The next step is E, which stands for enacting the plan. Identify the steps needed
+    to carry out the solution selected. '
+  - Breaking down actions into small steps may help you both feel accomplished and
+    visualize a path towards achieving your goal.
+  - How can Georgia enact her plan of making plans with her friends?
+  - 'Georgia can message her friend Sarah to see if she wants to set up a weekly
+    coffee outing '
+  - at the Core Starbucks on campus every Wednesday before they go to their introduction
+    to psychology class.
+  - Or, Georgia could message a group of her friends to see if they would want to
+    have a game night, attend a soccer or football game, or even go apple picking.
+  - "I think we\u2019re ready to move on to the final step, which is D or deciding
+    if the plan worked."
+  - 'After putting the plan into action, see if it worked. If the plan worked, great! '
+  - If the plan did not work, you can always give the plan more time or choose a
+    different option from the ideas you thought of previously.
+  - "Now, it's your turn. First, let\u2019s start with S: Selecting the problem."
+  - "Next, O: Open your mind to all the solutions. Come up with as many solutions
+    as you\u2019d like."
+  - 'Next, L: List the potential pros and cons.'
+  - 'Next, V: Verify the solution. Examine the pros and cons of the solution list
+    and rank the order of the solutions to which you think is best.'
+  - 'Next, E: Enacting the plan. Identify the steps needed to carry out the solution
+    selected. Breaking down actions into small steps may help you both feel accomplished
+    and visualize a path towards achieving your goal.'
+  - 'Next, D: Decide if the plan worked. You can always come back to this step later
+    on.'
+  - "Now that you\u2019ve learned a way to help trouble shoot any problem you may
+    encounter, you\u2019ve completed your exploration of the Roman Colosseum. "
+  - 'Take time to contemplate and practice your new skills in today''s activity. '
+  - Feel free to come back after using your new skills and write about it in your
+    adventure journal.

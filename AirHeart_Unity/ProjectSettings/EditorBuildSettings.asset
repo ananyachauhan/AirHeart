@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/PersistentAuthScene.unity
+    guid: 2c26c4ccb7d31cb4ab3e81f0011f3240
+  - enabled: 1
+    path: Assets/Scenes/AuthScene.unity
+    guid: ba0432080a717634a8ecc6df51f2d741
+  - enabled: 1
+    path: Assets/Scenes/StartScene.unity
+    guid: 80789f7a399397447ba23a966eeff607
+  - enabled: 1
+    path: Assets/Scenes/SetCondition.unity
+    guid: a9184278801dc0340a6c4403302ad9ca
+  - enabled: 1
+    path: Assets/Scenes/AvatarCreator.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/Scenes/AvatarLoader.unity
+    guid: 4e95a688d3a9fd24a881fda4c1d7b84e
+  - enabled: 1
+    path: Assets/Scenes/HomeScene.unity
+    guid: 8bf7a50b79ac66d4eb1d6b5d8019f55e
+  - enabled: 1
+    path: Assets/Scenes/MapScene.unity
+    guid: 630cdb003d98f6645b9dbd003acdf154
+  - enabled: 0
+    path: Assets/Samples/Ready Player Me WebView/1.2.0/WebView/WebView.unity
+    guid: e8996c57d7fa53f4599487a71ebec30e
+  - enabled: 1
+    path: Assets/Scenes/Activities.unity
+    guid: 61102b62a6cb8bb43805d2975bac21cb
+  - enabled: 1
+    path: Assets/Scenes/DailyQuestionnaire.unity
+    guid: a2b32efad38ecbd41a8fa17efd971a44
+  - enabled: 1
+    path: Assets/Scenes/Journal-1.unity
+    guid: 8c353b4e3131855468c25e9bb107e38b
+  - enabled: 1
+    path: Assets/Scenes/Journal-2.unity
+    guid: f29236e87b7ecf44dab4025fa45d336b
+  - enabled: 1
+    path: Assets/Scenes/Journal-3.unity
+    guid: 86bf7b943942275449032fe9a9096327
+  - enabled: 1
+    path: Assets/Scenes/MoodTracker.unity
+    guid: 480a922b3e3ea664aa296858e6089c4b
+  - enabled: 1
+    path: Assets/Scenes/Modules/Level_01.unity
+    guid: 93eeeb0a108e9d641914b4ff4ca91941
+  - enabled: 1
+    path: Assets/Scenes/Modules/Level_02.unity
+    guid: 15821a4f55708bf48850667bc8952b5f
+  - enabled: 1
+    path: Assets/Scenes/Modules/Level_03.unity
+    guid: 77ebd24fe5d193d4993b49940808063c
+  - enabled: 1
+    path: Assets/Scenes/Modules/Level_04.unity
+    guid: b5fe464f8a56730489836c9124c58fc9
+  - enabled: 1
+    path: Assets/Scenes/Modules/Level_05.unity
+    guid: ccd2ff694bdca4e44a82246ddd9eaad0
+  - enabled: 1
+    path: Assets/Scenes/Modules/Level_06.unity
+    guid: 8ba3d5db6bb842340adf738507f02cf6
+  - enabled: 1
+    path: Assets/Scenes/Modules/Level_07.unity
+    guid: a48a2ecc4c354794f8dd520b7f456f9c
+  - enabled: 1
+    path: Assets/Scenes/Modules/Level_08.unity
+    guid: 1cdbc7868c5bd924287abfcac766401f
+  - enabled: 1
+    path: Assets/Scenes/SOS.unity
+    guid: 0ba959a65925ea743800f158925864ea
+  - enabled: 1
+    path: Assets/Scenes/Help.unity
+    guid: e0dcc99c79944134c831777fda4a624d
+  - enabled: 1
+    path: Assets/Scenes/AvatarCreator_menu.unity
+    guid: 2a3247d2a89bcb74a91ecc1cb84549e3
+  m_configObjects: {}

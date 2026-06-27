@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23c51ba374afdd445a3582d05f8e1e6b, type: 3}
+  m_Name: Level_06_A
+  m_EditorClassIdentifier: 
+  dialogue:
+  - 
+  - 'Welcome to the Taj Mahal! This is the sixth stop along our journey to discover
+    the secrets of the seven wonders of the modern world. '
+  - "Widely recognized as one of the most iconic buildings in all of India, the Taj
+    Mahal encourages tourists to come take pictures of her beautiful architecture
+    and relaxing scenery. \r"
+  - Just as the Taj Mahal offers a relaxing atmosphere, in this module, you will
+    learn about different relaxation techniques.
+  - What is mindfulness? How would you define it?
+  - "That\u2019s a very good definition. I would define mindfulness as a practice
+    that can be helpful in calming the mind "
+  - by reducing our tendency to try to control the things around us, which often
+    makes our emotions worse.
+  - Does it ever feel like you are at the mercy of your thoughts? Many of us feel
+    like our minds are constantly
+  - 'going from thought-to-thought like a monkey swinging from tree-to-tree. This
+    is a very common experience! '
+  - 'The good news is when you notice that this is happening you are taking the first
+    step towards being mindful. '
+  - "\rYou can learn to notice your distractions and come back to the present moment.
+    This is one way to practice mindfulness. "
+  - 'Mindfulness helps us slow down to experience life as it is. '
+  - 'Sometimes, it is easy to feel overwhelmed or bogged down by to do lists, responsibilities,
+    or even just the weight of all the emotions we feel at present. '
+  - Before we look at a mindfulness exercise, tell me, how familiar are you with
+    the different kinds of nervous systems within the human body?
+  - "Alright, I\u2019m going to give a short overview of the different nervous systems
+    to help you understand "
+  - how mindfulness can reduce your negative emotions and the stress you feel in
+    your body.
+  - 'Did you know that your body consists of two different nervous systems? The central
+    nervous system, which is your brain and spinal cord, '
+  - "and then there\u2019s your peripheral nervous system, which is all of your nerves
+    branching out from your brain and spinal cord. "
+  - 'Within your peripheral nervous system, you have two additional nervous systems
+    which help our body regulate '
+  - 'heart rate, blood pressure, digestion etc., the sympathetic nervous system and
+    the parasympathetic nervous system. '
+  - 'Imagine you are driving a car. If you want to accelerate the car to pass through
+    a green light, you hit to accelerator. '
+  - 'Within your peripheral nervous system, the sympathetic nervous system is the
+    accelerator. '
+  - 'If your body needs adrenaline to exercise or run, the sympathetic nervous system
+    activates to increase your heart rate, so you can go fast. '
+  - 'Now imagine the parasympathetic nervous system as the brake pedal. '
+  - After you have exercised, you need your heart rate to return to normal resting
+    rate, so the parasympathetic nervous system is activated.
+  - 'Sometimes, when we are stressed or feel out of control, our heart rate and blood
+    pressure can rise. '
+  - 'Deep breathing is used to activate the parasympathetic nervous system to slow
+    down our heart and induce feelings of calm. '
+  - "This is a developed technique that involves slowing down the breath to communicate
+    \u201Csafety\u201D to the brain. "
+  - 'The speed of the breathing is more important than the depth of the breath. '
+  - 'Learning to master deep breathing can help you release those stressed or panicked
+    emotions and replace them with a calming sensation. '
+  - Have you ever used this technique before?
+  - 'Try this now as I give you instructions. Sit or stand comfortably and fold your
+    hands on your stomach. Breathe in slowly and calmly. '
+  - Fill up the belly with a normal breath. Breathe in for three seconds through
+    your nose.
+  - Fill up the belly with a normal breath. Breathe in for three seconds through
+    your nose.
+  - Hold that breath in for two seconds.
+  - Now release that breath out through your mouth for five seconds until all the
+    air is out of your lungs.
+  - 'Please continue to breathe like this as I speak. Try not to breathe in too heavily. '
+  - The hands should move up when you breathe in, as if you are filling up a balloon.
+  - Avoid lifting the shoulders as you inhale; rather, breathe into the stomach.
+  - "Let\u2019s do this exercise a few more times. Breathe in for two three seconds
+    through your nose."
+  - Hold that breath for two seconds, then release through your mouth for five seconds.
+  - One more time. Breathe in through your nose for three seconds.
+  - Hold for two seconds, and then release for five seconds.
+  - 'Excellent. This exercise can be used to reduce heart rate during anxiety or
+    panic attacks. '
+  - It can also help you calm your thoughts and emotions before a presentation or
+    test. How do you feel now?
+  - 'Take the time to implement this exercise whenever you are feeling stressed or
+    overwhelmed. '
+  - "This can be before a test, in the middle of a crowded grocery store, when you
+    feel a bit of anxiety of panic, or even as you\u2019re walking around campus. "
+  - This exercise is like a shortcut to convincing your brain that you are safe.
+  - 'We are going to do one more mindfulness exercise together. This is called the
+    five senses exercise, which is a grounding exercise. '
+  - 'The goal of this exercise is to help you become more present and aware of your
+    surroundings. '
+  - With the deep breathing involved, you may even experience feelings of stress
+    or anxiety slipping away.
+  - 'First, notice five things that you can see. '
+  - Look around as I am talking and list off five things that you can see in your
+    line of sight out loud.
+  - 'Very good. Next, notice four things that you can feel around you. '
+  - Bring awareness to your sense of touch and list and describe the texture of four
+    things that you can touch out loud.
+  - Very good. Next, notice three things that you can hear. Tune into your auditory
+    environment. What are three sounds that you hear in this moment?
+  - Very good. Now, what are two things that you can smell? Notice the two smells.
+    List what they are and what the remind you of out loud.
+  - Very good. Now, lastly, what is one thing that you can taste? Focus on your tastebuds
+    and name one thing out loud. You can take a drink or bite of something if you
+    need.
+  - Excellent. How are you feeling right now? Do you feel more in touch with your
+    surroundings?
+  - Use this grounding technique whenever you feel overwhelmed in the moment or overly-anxious
+    about an event. This can help bring you back to the present.
+  - "Now that you\u2019ve learned two strategies for mindfulness and relaxation,
+    you\u2019ve fully explored the Taj Mahal. "
+  - Take a day to explore, contemplate, and practice your new skills. Remember that
+    you can re-visit the Taj Mahal and practice your skills any time.

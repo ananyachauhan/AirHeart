@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23c51ba374afdd445a3582d05f8e1e6b, type: 3}
+  m_Name: Level_01_A
+  m_EditorClassIdentifier: 
+  dialogue:
+  - Hello, ! My name is James your personal virtual agent.
+  - Welcome to Machu Picchu! This is the first stop on our journey to explore the
+    seven wonders of the modern world.
+  - 'Machu Picchu was once home to the Incan emperor Pachacuti. '
+  - Just as his people learned lots of new information about the world around them,
+  - 'so shall you learn more about some potential emotions you may be feeling and
+    what can help. '
+  - 'First, we''re going to learn about cognitive behavioral therapy or CBT. '
+  - CBT is an evidence-based treatment for many problems, including depression and
+    anxiety.
+  - It shows that thoughts and behaviors affect the way we feel.
+  - Daily repetition of skills learned through CBT helps to retrain our sadness-influenced
+    habits.
+  - 'CBT takes practice and works best with a consistent, daily schedule. CBT depends
+    on follow-through. '
+  - 'The most important factor in whether the treatment works is the amount of work
+    you put into it. This can be as little as five to ten minutes a day. '
+  - 'CBT includes five different elements. Firstly, psychoeducation is information
+    regarding topics in mental health, such as depression. '
+  - 'The primary component is called cognitive restructuring. '
+  - This is challenging and learning different ways to think about a problem to reduce
+    the negative impact on your mood.
+  - Lastly, CBT is often combined with episodic future thinking. This includes picturing
+    future scenarios in a positive light to improve excitement and anticipation.
+  - Additional components include behavioral activation, problem-solving skills,
+    and relaxation techniques.
+  - But, what is depression? What does depression look like to you?
+  - Depression can be how someone acts, like not enjoying things that were once entertaining
+    or interesting.
+  - 'It can be how your body reacts, like fatigue or insomnia. '
+  - 'Lastly, it can be how you think, like persistent negative thoughts about yourself,
+    the world, or the future. '
+  - Have you experienced any of these symptoms?
+  - Everyone feels blue or sad sometimes.
+  - It is normal to have a bad day occasionally, shed tears after a sad movie, or
+    feel nervous before a big presentation and lose sleep.
+  - These are common human experiences that are a healthy and normal part of life.
+  - 'However, when these bad days or experiences last for months or longer, you may
+    be suffering from a depressive episode. '
+  - A depressive spiral is a negative situation that can transform into a worse situation
+    by other negative events compounding on top of one another.
+  - 'Stages can include a negative experience, suppressing emotions, rumination (repetitive
+    negative thinking), physical distress, and avoidance behaviors. '
+  - Have you experienced something like this before?
+  - If you believe you or someone you know is experiencing a depressive downward
+    spiral, do not worry.
+  - There are ways to prevent going further down the spiral and experiencing those
+    negative thoughts and feelings.
+  - 'The first step is to become aware of your situation. Recognize that you may
+    be experiencing a depressive spiral. '
+  - 'Second, take action. Look for patterns which encourage downward movement into
+    the spiral. '
+  - These patterns may be in thoughts you tell yourself throughout the day, your
+    outlook on certain people, activities, or events, or even your moods.
+  - "After you\u2019ve identified your patterns, actively work to break them."
+  - 'There are multiple techniques used for breaking the cycle, including positive
+    self-talk. '
+  - 'While this seems like a simple and mundane fix, shifting your outlook of yourself
+    from negative or neutral to positive can improve your mood and confidence. '
+  - "Let\u2019s look at an example. "
+  - "Let\u2019s say Sara has been struggling to get out of bed because she doesn\u2019t
+    see the point of "
+  - performing all of her daily tasks if they will not improve her mood or state
+    of mind.
+  - 'What could Sara do to help motivate herself? She could list small things she
+    is excited about for her morning, such as: '
+  - "I am looking forward to breakfast, I can\u2019t wait to open the curtain and
+    see the sun shining through the window, or I am excited to wear my favorite shirt. "
+  - Now you try. What is an example of positive self-talk?
+  - That sounds great! Sara could also try using positive affirmations.
+  - 'These are uplifting, user-centered statements which can improve your worldview
+    and self-view. '
+  - For example, I am going to rock my presentation today! I am feeling healthy and
+    strong!
+  - 'Today, I will focus on what makes me happy. While Sara may not believe these
+    affirmations in the moment she says them, '
+  - 'this positive attitude could help start her morning in a positive light compared
+    to a negative outlook. '
+  - She can also write down the affirmations to revisit throughout the day.
+  - Now you try. What are three positive affirmations for yourself today?
+  - Those sound excellent! Now that you have learned about CBT, depression, and positive
+    self-talk, you have completely explored Machu Picchu.
+  - 'Take time to explore, contemplate and practice your new skills. '
+  - "When you feel yourself slipping into a depressive spiral, try reminding yourself
+    of the things you\u2019re looking forward to or of your positive affirmations."
+  - Feel free to come back after using your new skills and write about it in your
+    adventure journal.

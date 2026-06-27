@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23c51ba374afdd445a3582d05f8e1e6b, type: 3}
+  m_Name: Level_08_A
+  m_EditorClassIdentifier: 
+  dialogue:
+  - 
+  - "Welcome back home to Clemson. We\u2019re sitting on Bowman Field in front of
+    Old Main, which was formerly called Tilman Hall. "
+  - "Sitting on this field in front of one of Clemson University\u2019s most iconic
+    landmarks, let\u2019s review what we learned while out discovering the seven
+    wonders of the modern world. "
+  - 'Over the past two weeks, you have learned about the depressive spiral, how to
+    identify and challenge your maladaptive thoughts and behaviors, '
+  - 'how to solve problems, how to use deep breathing to reduce stress, you have
+    learned about behavioral activation and the importance of activity planning, '
+  - 'and how to use episodic future thinking to heighten positive emotions when thinking
+    of your plans for the day. '
+  - Out of all of these lessons, which one was your favorite?
+  - Why was this module your favorite?
+  - I see. Was there a specific module that you found most useful in your everyday
+    life?
+  - Okay, I understand. Well for this module, we are going to quickly review what
+    you learned in the previous modules.
+  - 'First, we learned about CBT and depression. '
+  - 'CBT stands for cognitive behavioral therapy, which is a short-term, evidence-based
+    treatment for many problems, including depression and anxiety. '
+  - 'It is based on science that shows that thoughts (cognitions) and behaviors (actions
+    or choices) affect the way we feel (emotions). '
+  - 'Depression is a negative mood, emotion, or the clinical condition which can
+    produce a number of both physical and emotional symptoms. '
+  - What was your takeaway from this module?
+  - 'Alright, I understand. The next module taught us how to identify maladaptive
+    thoughts and beliefs. '
+  - By identifying cognitive distortions and automatic thoughts and beliefs, we can
+    determine the real emotions and beliefs behind the thoughts.
+  - How have you used these skills since you learned about them?
+  - 'Okay, very good. After identifying, we learned about challenging these thoughts
+    and beliefs, thought stopping, ABCD Method, and healthy thinking. '
+  - These activities can help to overcome the negative thoughts and beliefs you
+  - 'hold about yourself and replace them with more positive ones which improve your
+    quality of life. '
+  - How have you used these skills since you learned about them?
+  - 'Okay, very good.Activity monitoring learned with Behavioral Activation and the
+    SOLVED Technique from the problem-solving module '
+  - both provide examples of exercises to help encourage pleasant activities and
+    reduce stress from a variety of problems.
+  - Did you do the activities you planned in the behavioral activation module?
+  - Alright. What about using the SOLVED technique? Did the solution you identified
+    help improve your problem?
+  - 'Different relaxation techniques, like deep breathing and the 5 senses ground
+    technique can help to fight against negative or depressive emotions and moods '
+  - 'and reduce stress by lowering your heart rate to a normal resting state. '
+  - Did you use this breathing technique after learning about it in the modules?
+    Did it help?
+  - Okay. What about the grounding technique involving your 5 senses? Did you use
+    that method outside of this app?
+  - 'Alright. Well, it was wonderful working with you and getting to know you over
+    the past two weeks.  '
+  - 'I hope I have been of some use to you and have taught you some valuable techniques
+    that you can use or teach to others. '
+  - "I also hope you enjoyed your journey to the seven wonders of the modern world,
+    and that you\u2019ll come back to see me soon."

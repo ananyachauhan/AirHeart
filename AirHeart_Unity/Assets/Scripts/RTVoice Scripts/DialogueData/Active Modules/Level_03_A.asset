@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23c51ba374afdd445a3582d05f8e1e6b, type: 3}
+  m_Name: Level_03_A
+  m_EditorClassIdentifier: 
+  dialogue:
+  - 
+  - 'Welcome to the Christ the Redeemer statue located in Rio de Janeiro! This is
+    the third stop along our journey to discover the secrets of the seven wonders
+    of the modern world. '
+  - 'The Christ the Redeemer statue stands at the top of Mount Corcovado, one of
+    the most populous cities in Brazil! '
+  - 'While architects and engineers inevitably encountered many difficulties, challenges,
+    and speed bumps during construction of this nearly 100 feet tall statue, '
+  - 'so shall you learn about how to overcome and challenge your maladaptive thoughts
+    and behaviors. '
+  - 'In the previous module, we learned how to identify maladaptive thoughts, '
+  - 'especially ones that stem from cognitive distortions, such as jumping to conclusions,
+    catastrophizing, and filtering. '
+  - 'For this module let''s talk about how to challenge and overcome these negative
+    thoughts. '
+  - 'Once you identify the cognitive distortions you hold, you can begin to explore
+    how those distortions took root and why you came to believe them. '
+  - When you discover a belief that is destructive or harmful, you can begin to challenge
+    it.
+  - 'One way to challenge maladaptive thoughts is to work to decrease the thoughts
+    that makes us feel bad. '
+  - 'When a thought is ruining your mood or making you anxious or upset, schedule
+    a specific worry time '
+  - 'so you can concentrate completely on your task and leave the rest of the day
+    worry free. '
+  - 'Worry time can be 10-30 minutes. '
+  - "If you begin to worry about something upcoming, remind yourself that you\u2019ve
+    set aside a time to worry later and reorient yourself to the task at hand. "
+  - Do you have a specific time when you worry about things?
+  - Additionally, you can practice self-compassion
+  - 'This includes being kind, present, and understanding that you are human. '
+  - 'Imagine a time when you were being critical of yourself. How would you talk
+    to a friend who was talking about themselves that way? '
+  - 'Gently, non-judgmentally, and patiently. You owe this to yourself as well as
+    others. '
+  - Be a friend and companion to yourself.
+  - 'Recognize and acknowledge that everyone struggles sometimes, even though our
+    struggles may be different. No one is perfect.  '
+  - 'Lastly, you can talk back to your thoughts. Ask yourself, what are you thinking?
+    Then try to talk back to the thought that is hurting you. '
+  - 'A great example of this is the ABCD method. '
+  - 'A is the Activating event or what happened. '
+  - 'B is the Belief or the thought you are having. '
+  - 'C is the Consequence or the feeling you have because of the thought. '
+  - "D is the Dispute or talk back to the thought. Let\u2019s look at an example. "
+  - 'Leo has been feeling very down, and he thinks it is because he is failing his
+    calculus 2 class. '
+  - The activating event is the fact that Leo is failing his class.
+  - "The belief or thoughts he has about this fact include: \u201CI\u2019m not smart
+    enough to pass. I\u2019ll never be a good engineer\u201D. "
+  - 'The Consequence of thinking these thoughts is feeling very sad, unmotivated,
+    and defeated. '
+  - "Now, it\u2019s time to dispute his thoughts. The Dispute can look something
+    like this: "
+  - "\u201CThere are lots of people who struggle with specific courses during their
+    college experience.  "
+  - "This does not mean that they could not achieve their career goals.\u201D "
+  - "Additionally, Leo could think \u201Ccalculus is hard and not doing well in one
+    class does not mean I will not make a good engineer.\u201D "
+  - "Now it\u2019s your turn. What is an activating event that made you feel sad,
+    mad, or just overall not great?"
+  - What was the belief that encouraged that thought?
+  - How did this thought make you feel?
+  - "Lastly, let\u2019s dispute it. Talk back to this thought and replace it with
+    a better one."
+  - "Great job! It\u2019s not always easy to break down your maladaptive thoughts
+    and behaviors this way, but knowing how is an important first step. "
+  - 'Remember, after you dispute your negative thoughts, the next step is to replace
+    them with positive, self-affirming thoughts, '
+  - "like \u201CI can do this\u201D or \u201CI may have struggled today, but that
+    does not mean I am failing. I can and will do better tomorrow.\u201D"
+  - "Now that we\u2019ve learned how to challenge maladaptive thoughts and beliefs,
+    you\u2019ve fully explored the Christ the Redeemer statue. "
+  - Take a day to explore, contemplate, and practice your new skills. Feel free to
+    come back after using your new skills and write about it in your adventure journal.

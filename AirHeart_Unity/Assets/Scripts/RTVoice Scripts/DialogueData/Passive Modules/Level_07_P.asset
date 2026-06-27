@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23c51ba374afdd445a3582d05f8e1e6b, type: 3}
+  m_Name: Level_07_P
+  m_EditorClassIdentifier: 
+  dialogue:
+  - 'Welcome to the Great Wall of China! This is your seventh stop along your journey
+    to explore the seven wonders of the modern world. '
+  - 'This Great Wall was constructed in the 3rd century BCE and took nearly 2,300
+    years to complete. '
+  - Just like the past rulers of China thought to the future when they built the
+    wall to protect them for years to come, you are going to learn about episodic
+    future thinking.
+  - You may be wondering, what is episodic future thinking?
+  - 'Well, this is a technique to imagine positive events which are coming up soon,
+    as well as, potential positive events occurring later in the future, in great
+    detail. '
+  - 'This helps to reduce anxieties or potential hesitations when it comes to going
+    to the event. '
+  - 'There may be positive events or small things that make you smile more than you
+    notice.  '
+  - "Let\u2019s do an example. Cathy has been diagnosed with major depressive disorder
+    and often struggles with finding interest in things that previously brought her
+    joy. "
+  - "She\u2019s stopped cycling and swimming due to encroaching deadlines from school
+    and often has to drag herself out of bed in the morning. "
+  - "Let\u2019s work with Cathy as she practices episodic future thinking.  "
+  - "First, let\u2019s look at a positive event for today. It\u2019s Tuesday, so
+    Cathy has one class on campus, introduction to anthropology. "
+  - 'She will get dressed in something comfortable, put on her new boots which she
+    really loved when she got them, grab her bag, and walk down to her car. '
+  - 'In her car, Cathy has a rubber duck on her dashboard given to her by her boyfriend
+    Dylan. This duck could be a nice reminder to Cathy that she is loved. '
+  - 'In her class, she plans to sit next to her friend Imani who always has a fun
+    story. '
+  - 'After class, Cathy can walk to her favorite coffee shop where she could order
+    her favorite coffee and a muffin and sit in her favorite spot by the window. '
+  - "The couch is comfortable, there\u2019s an outlet nearby, and the cozy atmosphere
+    usually makes her feel calm. "
+  - "At home, she puts on her favorite TV show, and heats up her leftover Chipotle.
+    She hasn\u2019t really felt like making a lot of food, so she mostly orders food
+    online. "
+  - "It\u2019s her favorite food order, so she will have a good dinner tonight.  "
+  - "See how Cathy\u2019s story had lots of detail and she noticed some small things
+    like the caf\xE9 or the rubber duck from Dylan that can make her day more positive. "
+  - "Why don\u2019t you try? Think about your day tomorrow. What are the positive
+    events you could encounter, big or small?  "
+  - What about next week?
+  - What about next month?
+  - "You\u2019ve completely explored the Great Wall of China! Keep practicing the
+    things you\u2019ve learned, and you will overcome those negative emotions that
+    you are feeling. "
+  - Take time to explore, contemplate and practice your new skills in today's activity.
+    Feel free to come back after using your new skills and write about it in your
+    adventure journal.

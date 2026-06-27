@@ -1,0 +1,20 @@
+# This file uses centimeters as units for non-parametric coordinates.
+
+mtllib background.mtl
+g default
+v -4.000000 -2.500000 -0.000018
+v 4.000000 -2.500000 -0.000018
+v -4.000000 2.500000 -0.000018
+v 4.000000 2.500000 -0.000018
+vt 0.005116 0.002900
+vt 0.994884 0.002900
+vt 0.994884 0.997616
+vt 0.005116 0.997616
+vn 0.000000 0.000000 1.000000
+vn 0.000000 0.000000 1.000000
+vn 0.000000 0.000000 1.000000
+vn 0.000000 0.000000 1.000000
+s off
+g background:background
+usemtl background:initialShadingGroup
+f 1/1/1 2/2/2 4/3/3 3/4/4

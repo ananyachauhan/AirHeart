@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "868491378851",
+    "project_id": "airheart-2",
+    "storage_bucket": "airheart-2.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:868491378851:android:d8d540c6d638ab4e1fff16",
+        "android_client_info": {
+          "package_name": "com.clemson.AH"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8ZYLQAFmyydXICiMPWQgqWwkGJQG8GII"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

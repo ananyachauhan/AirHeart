@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23c51ba374afdd445a3582d05f8e1e6b, type: 3}
+  m_Name: Level_05_P
+  m_EditorClassIdentifier: 
+  dialogue:
+  - 
+  - 'Welcome to Petra! This is the fifth stop along our journey to discover the secrets
+    of the seven wonders of the modern world. '
+  - 'This ancient city was founded over two millennia ago as a center of wealth and
+    trade between Egypt, Arabia, and the Mediterranean Sea. '
+  - 'Just as time in this ancient city must have been busy and full of life, in this
+    module '
+  - 'you will learn about a technique to help you incorporate positive actions and
+    rest into your day-to-day life. '
+  - 'Behavioral activation includes a set of procedures and techniques that helps
+    you understand how behaviors influence your emotions. '
+  - 'Sometimes, the worse we feel, the more we want to isolate or avoid pleasant
+    events. '
+  - 'However, this interaction with others or pleasant events is what helps us avoid
+    falling into the depressive spiral. '
+  - 'Re-introducing pleasant events can serve to improve mood in many ways. '
+  - It helps to reverse avoidance or isolation behaviors, which can help us feel
+    more socially connected to our friends and family.
+  - It can reintroduce physical activity, such as going for a walk, exercising, or
+    other activities like paddle boarding, hiking, or even walking around campus.
+  - 'Planning or being a part of a pleasant event can help increase self-confidence
+    within ourselves and feelings of usefulness and purpose. '
+  - Pleasant events can help improve productivity, which in turn can help us feel
+    proud of accomplished.
+  - Behavioral activation includes understanding the vicious cycles, monitoring our
+    daily activities, activity scheduling, and reducing avoidance.
+  - "Here\u2019s a quick question. "
+  - Do you stop doing things because you feel sad, disheartened, or depressed? Or,
+    do you start to feel depressed because you stop doing things?
+  - 'Well, the answer can actually be both. '
+  - 'More often than not, the less you do, the more depressed you feel. The more
+    depressed you feel, the less you do. '
+  - This is called a vicious cycle.
+  - 'To break this vicious cycle, you should increase those healthy activities which
+    make you currently or previously feel better, '
+  - 'like grabbing a cup of coffee with a friend or re-introducing a favorite hobby. '
+  - 'Scheduling pleasurable activities helps prevent the downward spiral and reduces
+    avoidance behavior. '
+  - "Just telling yourself to \u201Cfeel better\u201D isn\u2019t enough, the things
+    that you do will change the way that you are feeling. "
+  - "There doesn\u2019t have to be a special event, just the will to do the things
+    that make you happy and feel relaxed. "
+  - "Why don\u2019t you make a note in your phone or on a piece of paper to enact
+    those plans. I\u2019ll give you a moment to do so."
+  - 'Another thing you can do to help promote healthy behaviors is called activity
+    monitoring. '
+  - 'This is being aware of your actions and behaviors in order to understand which
+    behaviors help you feel better, '
+  - 'which continue to maintain the sad, sullen moods, and which make you feel worse. '
+  - 'Remember how in a previous module, we discussed identifying negative thoughts
+    and challenging them. '
+  - 'Behavioral activation is similar. This way we work to identify patterns of negative
+    behaviors which lead to negative emotions. '
+  - 'We can also work to change these negative behaviors to ones which are healthy
+    and promote positive feelings and ideas of self-worth. '
+  - 'In addition to negative behaviors, next time you feel happy or joyful, take
+    note of what actions brought upon these feelings. '
+  - 'Try to implement more of the positive behaviors into your daily and weekly routines
+    to promote a happier and healthier lifestyle. '
+  - Now, it's your turn. What is one behavior that may make you feel worse?
+  - Now, what is a behavior that you could substitute this one for to help yourself
+    feel better and pull yourself out of a bad mood?
+  - What is one action that typically leads to positive emotions?
+  - What are two things that you could plan to do this week that would help improve
+    your mood?
+  - "Now that we\u2019ve learned different behavioral activation skills, you\u2019ve
+    fully immersed yourself in ancient life at Petra. \r"
+  - 'Take a day to explore, contemplate, and practice your new skills in today''s
+    activity. '
+  - 'Feel free to come back after using your new skills and write about it in your
+    adventure journal. '
+  - 'Remember that you can re-explore Petra and practice your skills any time. '

@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23c51ba374afdd445a3582d05f8e1e6b, type: 3}
+  m_Name: Level_02_A
+  m_EditorClassIdentifier: 
+  dialogue:
+  - 
+  - Welcome to Chichen Itza! This is the second stop along our journey to discover
+    the secrets of the seven wonders of the modern world.
+  - 'Chichen Itza was an ancient Mexican city built by the Mayan people during the
+    6th century CE and has since attracted tourists from all parts of the world. '
+  - "As we visit this ancient city that has been distorted by time and nature, let\u2019s
+    pause to learn about how to identify our own cognitive distortions."
+  - "First let\u2019s start with what are automatic thoughts. "
+  - 'Automatic thoughts are a brief stream of thought about ourselves and others. '
+  - 'They largely apply to specific situations or events and occur quickly throughout
+    the day as we appraise ourselves, our environment, and our future. '
+  - 'We are often unaware of these thoughts but are familiar with the emotions that
+    they create within us. '
+  - A bad version of automatic thoughts is called maladaptive automatic thoughts.
+  - 'Maladaptive automatic thoughts are distorted reflections of a situation, which
+    are often accepted as true. '
+  - 'Two types of these are worry and rumination. '
+  - 'For example, if Jane jumbles her words during a group presentation, a maladaptive
+    automatic thought may present itself as '
+  - "\u201CI messed up my words, no one understood me! I\u2019ve let the team down.
+    If we don\u2019t do well on our presentation, it\u2019s going to be my fault.\u201D  "
+  - 'Why do we have these negative thoughts? When we are feeling depressed and anxious, '
+  - 'our brain wants us to think about potentially dangerous things in our environment
+    in order to keep us safe. '
+  - 'Identifying maladaptive automatic thoughts is the first step in enacting change. '
+  - 'Dysfunctional automatic thoughts often fall into certain categories. '
+  - 'These are common "cognitive distortions" or thinking errors. '
+  - 'Some common cognitive distortions include filtering, jumping to conclusions,
+    or catastrophizing. '
+  - 'Filtering refers to the way a person can ignore all the positive and good things
+    in life to focus solely on the negative. '
+  - Has something like this happened to you? If so, what happened?
+  - 'Thank you for telling me about your experience, the first step to combatting
+    these harmful thoughts and beliefs is to identify them. '
+  - "By doing so, you\u2019re taking strides to overcome the negativity, which can
+    improve your quality of life. "
+  - 'The next cognitive distortion, jumping to conclusions, refers to the tendency
+    to be sure of something without any evidence at all. '
+  - 'For example, we might be convinced that someone dislikes us without having any
+    real evidence, '
+  - 'or we might believe that our fears will come true before we have a chance to
+    really find out. '
+  - Has something like this happened to you? If so, what happened?
+  - 'Thank you for telling me about your experience, I know it can be difficult to
+    talk about these type of negative thought patterns. '
+  - "Together we\u2019ll continue to work through these maladaptive thoughts and
+    beliefs until we can overcome them. "
+  - 'By doing so, we can improve your quality of life. '
+  - 'Another cognitive distortion is catastrophizing. '
+  - 'This refers to the belief that the worst will happen or has happened, based
+    on an incident that is nowhere near as catastrophic as it is made out to be. '
+  - 'For example, you may make a small mistake at work and be convinced that it will
+    ruin the project you are working on, '
+  - "that your boss will be furious, and that you\u2019ll lose your job. "
+  - Has something like this happened to you? If so, what happened?
+  - 'Thank you for telling me about your experience. Over the next two weeks, we
+    will work together to find ways to combat this type of negative thinking. '
+  - 'We will work together to overcome these thoughts and create a healthier thought
+    process. '
+  - Additionally, we will provide you with some coping skills to help you combat
+    the negative thoughts.
+  - 'When faced with an automatic thought, take a moment to assess the real emotions
+    or beliefs behind that automatic thought. '
+  - "Let\u2019s do a quick exercise to help you identify some of your own maladaptive
+    thoughts and beliefs. "
+  - Please indicate a situation where you experienced a maladaptive automatic thought,
+    and how it made you feel.
+  - 'Remember, automatic thoughts are simply ideas. Feeling them strongly does not
+    make them real. '
+  - 'Remember that you have friends and family who love you and are very proud of
+    you. '
+  - 'Today, we talked about only a few of the known cognitive distortions. '
+  - 'If you are interested in learning more about the different cognitive distortions
+    and how to overcome them, '
+  - 'there are great online resources by Harvard Health and PsycCentral which break
+    down fifteen common distortions. '
+  - 'If you do experience any of these cognitive distortions, try to identify them
+    and remember that they are just automatic thoughts. '
+  - Take time to explore, contemplate and practice your new skills. Feel free to
+    come back after using your new skills and write about it in your adventure journal.

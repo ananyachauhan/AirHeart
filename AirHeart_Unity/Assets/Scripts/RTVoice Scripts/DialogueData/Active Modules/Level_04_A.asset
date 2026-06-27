@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23c51ba374afdd445a3582d05f8e1e6b, type: 3}
+  m_Name: Level_04_A
+  m_EditorClassIdentifier: 
+  dialogue:
+  - 
+  - 'Welcome to the Roman Colosseum! This is your fourth stop along our journey to
+    discover the seven wonders of the modern world. '
+  - Built around 72 AD, the architects of the Roman Colosseum had to conquer a variety
+    of slip-ups and problems encountered along the way.
+  - Additionally, they had to ensure that this glorious building would stand the
+    test of time.
+  - 'Just as they overcame their challenges, you will learn about how to implement
+    problem-solving into your own life. '
+  - 'What is problem-solving? Most people have some sort of idea or definition for
+    the concept, '
+  - 'and often implement it to overcome unforeseen challenges in their day-to-day
+    life. '
+  - 'However, problem-solving can become more difficult during a depressive episode. '
+  - 'Specifically within this context, problem-solving includes techniques where
+    an individual '
+  - 'attempts to identify effective means of coping with their problems of everyday
+    living. '
+  - 'This involves a set of steps for analyzing a problem, identifying options for
+    coping, evaluating the options, '
+  - 'deciding upon a plan, and developing strategies for implementing the plan. '
+  - "Let\u2019s talk about the SOLVE technique. This helps guide you through steps
+    to identify and solve problems encountered in your life. "
+  - 'Each letter of the word SOLVE stands for a separate step in this technique. '
+  - First, starting with S or Selecting the problem. Think about situations when
+    you feel distress.
+  - 'For example, do you experience any family stress, mobility issues, managing
+    your mood, or emotional or social problems? '
+  - "Let\u2019s take Georgia for example. Georgia is a 21-year-old senior in college "
+  - 'who was diagnosed with major depressive disorder (MDD) during the COVID-19 pandemic. '
+  - 'Georgia had to do her freshman and sophomore years alone, isolated in her dorm
+    room. '
+  - 'When the pandemic ended, Georgia felt herself getting better, however, she feels
+    herself slipping into a depressive episode. '
+  - 'She wants to find a way to reduce her negative symptoms and break out of her
+    depressive spiral.  '
+  - 'Next is O or opening your mind to all solutions. This is where you brainstorm
+    all possible solutions. '
+  - "Even ideas that seem ridiculous may generate realistic solutions. Let\u2019s
+    return to Georgia. "
+  - 'What are some solutions Georgia could come up with to help her reduce her symptoms
+    of MDD and escape her depressive spiral? '
+  - 'This is a great suggestion. The solutions I thought of were that Georgia could
+    talk to her psychiatrist or plan one outing with her friends per week. '
+  - "L stands for listing the potential pros and cons of each potential solution.
+    Let\u2019s look at the solutions Georgia came up with. "
+  - First, Georgia said that she could talk to her doctor. What are some pros for
+    this suggestion?
+  - Absolutely. Now, what are some cons?
+  - 'Very good comments. The other solution was to plan one outing with her friends
+    per week. '
+  - What are some pros for this solution?
+  - 'Absolutely. What about cons for this idea? '
+  - 'Very true. The next step is V or verifying the best solution. Examine the pros
+    and cons of the solutions listed. '
+  - 'You may want to rank order the solutions based on which solutions are most practical
+    and/or desirable. '
+  - For Georgia, which plan do you think she should choose?
+  - 'Very good. The next step is E, which stands for enacting the plan. Identify
+    the steps needed to carry out the solution selected. '
+  - 'Breaking down actions into small steps may help you both feel accomplished and
+    visualize a path towards achieving your goal. '
+  - How can Georgia enact her plan of talking to her psychiatrist or planning a weekly
+    outing with her friends?
+  - "Very good suggestions. I think we\u2019re ready to move on to the final step,
+    which is D or deciding if the plan worked. "
+  - 'After putting the plan into action, see if it worked. If the plan worked, great! '
+  - 'If the plan did not work, you can always give the plan more time or choose a
+    different option from the ideas you thought of previously. '
+  - "Now that you have seen Georgia walk through the steps of the SOLVED problem-solving
+    strategy, it\u2019s your turn. "
+  - What is one problem you are currently facing?
+  - What are two solutions which you could use to help solve this problem or improve
+    your situation?
+  - Those sound great. What are the pros for the first potential solution?
+  - Okay, now what are the cons?
+  - What about the second potential solution? What are the pros for this solution?
+  - Okay, now what are the cons?
+  - Out of these two solutions, which one is your preferred solution?
+  - Okay, and what is your current plan for enacting your idea?
+  - 'That sounds like a great idea! '
+  - 'After you have enacted your plan, be sure to decide if it worked or reduced
+    the stress that this problem is placing on your life. '
+  - If the plan did not turn out the way you intended it to, maybe you can try the
+    other option you thought of previously.
+  - "Now that you\u2019ve learned a way to help trouble shoot any problem you may
+    encounter, you\u2019ve completed your exploration of the Roman Colosseum. "
+  - 'Take time to contemplate and practice your new skills today or tomorrow. Feel
+    free to come back after '
+  - using your new skills and write about it in your adventure journal.

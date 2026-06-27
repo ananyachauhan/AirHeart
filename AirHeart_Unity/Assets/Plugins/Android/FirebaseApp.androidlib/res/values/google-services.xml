@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id">
+  <string name="gcm_defaultSenderId" translatable="false">868491378851</string>
+  <string name="google_storage_bucket" translatable="false">airheart-2.appspot.com</string>
+  <string name="project_id" translatable="false">airheart-2</string>
+  <string name="google_api_key" translatable="false">AIzaSyA8ZYLQAFmyydXICiMPWQgqWwkGJQG8GII</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyA8ZYLQAFmyydXICiMPWQgqWwkGJQG8GII</string>
+  <string name="google_app_id" translatable="false">1:868491378851:android:d8d540c6d638ab4e1fff16</string>
+</resources>
